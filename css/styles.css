@@ -58,6 +58,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+.product-card__media img,
+.gallery__art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 body {
   margin: 0;
   font-family: var(--font-body);
