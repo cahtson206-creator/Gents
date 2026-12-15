@@ -8,13 +8,13 @@
 const CONFIG = {
   // WhatsApp number in international format, DIGITS ONLY (no +, spaces or dashes).
   // Example: Papua New Guinea 7000 0000 -> "67570000000"
-  whatsappNumber: "67570000000",
+  whatsappNumber: "67573109601",
 
   // How the phone number appears on the page
-  phoneDisplay: "+675 7000 0000",
+  phoneDisplay: "+675 7310 9601",
 
   // Email address
-  email: "hello@gentscrafting.pg",
+  email: "cahtson206@gmail.com",
 
   // Social media profile URLs. Leave as "" until you have the links.
   socials: {
