@@ -2338,7 +2338,6 @@ body.nav-open .nav-backdrop { opacity: 1; visibility: visible; }
 @media (max-width: 1100px) {
   .hero__name { font-size: clamp(4rem, 9.8vw, 6.4rem); }
   .float-card--1 { top: 4%; left: auto; right: 0; }
-  .float-card--2 { display: none; }
   .footer__grid { grid-template-columns: 1.3fr 0.7fr 0.8fr 1fr; gap: 2rem; }
 }
 
@@ -2546,13 +2545,35 @@ body.nav-open .nav-backdrop { opacity: 1; visibility: visible; }
     font-size: 0.63rem;
     letter-spacing: 0.23em;
   }
+    .float-card {
+    gap: 0.4rem;
+    padding: 0.4rem 0.55rem 0.4rem 0.4rem;
+  }
+  .float-card__icon {
+    width: 26px;
+    height: 26px;
+  }
+  .float-card__icon .icon {
+    width: 14px;
+    height: 14px;
+  }
+  .float-card strong {
+    font-size: 0.54rem;
+    letter-spacing: 0.08em;
+  }
+  .float-card small {
+    display: none; /* drop subtitle on tiny screens to save space */
+  }
+
+  .float-card--1 { top: 0;    right: 0;  left: auto; }
+  .float-card--2 { top: 42%;  right: -2%; left: auto; }
+  .float-card--3 { bottom: 0; left: 0;   right: auto; }
   .section-head--center .eyebrow::before,
   .section-head--center .eyebrow::after { width: 18px; }
 
   .hero__actions .btn { flex: 1 1 100%; }
   .hero__visual { min-height: 300px; }
   .emblem { width: min(82vw, 280px); }
-  .float-card--1 { display: none; }
   .float-card--3 { left: 0; }
 
   .gallery__grid { column-count: 1; }
