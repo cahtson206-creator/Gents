@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# EDIT: replace with your real domain when the site is live
+Sitemap: https://www.gentscrafting.pg/sitemap.xml
